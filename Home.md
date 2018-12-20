@@ -61,3 +61,9 @@ https://help.ubuntu.com/community/Kernel/Compile
 ### Kernel source code
 
 https://elixir.bootlin.com
+
+### Kernel networking structure (sk_buff)
+
+https://elixir.bootlin.com/linux/v4.15/source/include/linux/skbuff.h#L658
+
+http://vger.kernel.org/~davem/skb.html
